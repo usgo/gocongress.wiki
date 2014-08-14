@@ -1,1 +1,1 @@
-Welcome to the gocongress wiki!
+* [[Starting a New Year]]
