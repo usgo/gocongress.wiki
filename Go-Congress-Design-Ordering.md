@@ -1,1 +1,0 @@
-Designing and ordering items for Go Congress can be surprisingly time-consuming and difficult, especially if you want to venture past ordering exactly the same kind of items that have been used in previous years.
