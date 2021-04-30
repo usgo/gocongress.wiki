@@ -49,3 +49,81 @@ No-Show Opponents Players have 20 minutes to show up for their game after the st
 Please note that OGS usernames will be used for pairing. Once pairs are posted, players will be required to find their opponent on OGS and coordinate with them to create a game using the correct tournament settings.
 
 Pairs and results will be linked on this page. Pairings will go up at least one hour before the start of each round, and standings will be posted as soon as all results are in.
+
+
+<h3>Blitz Tournament</h3>
+
+<h3>9x9 Tournament</h3>
+
+
+<h3>Double Digit Kyu Tournament</h3>
+**(Result Submissions Form)[]**
+
+(Standings after Round 2)[]
+
+Wednesday July 20, **Round 3**: (Player List)[] || (Pairings)[]
+
+**Time and Date**
+*Round 1: Tuesday, 8/4 at 8p EDT/5p PDT
+*Round 2: Tuesday, 8/4 at 9:30p EDT/6:30p PDT
+*Round 3: Wednesday, 8/5 at 8p EDT/5p PDT
+*Round 4: Wednesday, 8/5 at 9:30p EDT/6:30p PDT
+
+Time Settings 30 minutes main time with 3 periods of 30 second byo-yomi.
+
+**Platform:** The Double-Digit Kyu Tournament will be hosted on KGS. The KGS Terms of Service and Privacy Policy are available here: http://gokgs.com/tos.jsp. If you don’t have a KGS account, (sign up)[ttp://gokgs.com/register/index.html] on their website.
+
+**Description:** Two rounds will be played on each day of the DDK Tournament.  The first round will begin promptly at 8:00 p.m. EDT/ 5:00 p.m. PDT. You need to be signed in to KGS and in the AGA Tournament Room at least 30 minutes before the start so that you can find your pairing. Game challenges need to be posted and ready to start on time.
+
+You need to install freeware Client and SGF Editor CGoban first: (KGS)[http://www.gokgs.com/] is not available for iPad. If you don’t have a KGS account, (sign up)[http://gokgs.com/register/index.html] on their website.
+Please don’t use “the Shin KGS Web Interface” or “the GoUniverse Chrome Extension”.
+**Pairings:** A link to the pairings spreadsheet will be posted in the AGA Tournament Room before 6 pm EDT. Pairings will be posted for the first game on Tuesday and the first game on Wednesday. The player taking Black should create the game.
+
+**How to start a new game**
+
+How to enter “AGA Tournaments” room KGS->Rooms->Room List->Tournaments->AGA Tournaments
+Click “Custom Game” button at top right corner. In the pop-up window, put ID of your opponent in title. In the drop-up menu, choose “Free” game.
+**Rules:** AGA rules In even games, komi for White is 7.5 points.
+Time System is “Byo-Yomi” 30 minutes main time plus three periods of 30 seconds byo-yomi
+File -> Set Preferences -> Check “Flashing” and Select “Beeping” or “10s Countdown”.
+**Byes:** If you have to skip a round, you must request a “bye” from the TD before 8 pm EDT the night before that round. You can email the TD at [ddk@gocongress.org]. If a bye is not requested ahead of time and you miss a round, you will automatically forfeit the game.
+
+**Handicaps:** Games will be handicapped based on rank. The TD will make every effort to minimize the number of handicap games each player has, but some players may have more handicap games than others. In even games, compensation to white (komi) of 7.5 points. In handicap games, komi for white is 0.5 points.
+
+**Rules:** AGA rules will be used. Komi for white is 7.5 points.
+
+**Forfeits and Escapers:** A game will be forfeit if a player is more than 15 min late. A game will be declared over if one player “escapes” the game for 15 minutes without letting a TD or opponent know what happened. If someone “escapes” repeatedly, the TDs may at their discretion remove the player from the tournament.
+
+**Results:** The winner of the game should report the result. There is a link to the Results Form in the lower panel. You should fill in your email so that we can send to a confirmation. Please send the results promptly so that new pairings can be created for the next round. Look for the Final Standings and Prizes link on Thursday, August 6.
+
+
+
+<h3>Relay Go Competition</h3>
+
+<h3>Bob High Memorial Song and Poetry Competition</h3>
+
+<H3>Hangouts</h3>
+For those who miss the camaraderie of the US Go Congress, and for those who want to make some new go-playing friends, we are offering a chance to “hangout” on Zoom.
+
+Hangout Times
+*Sunday 8/2 10pm-11pm EDT/8pm-9pm PDT
+*Sunday 8/9 3pm-6pm EDT/12pm-3pm PDT
+*Sunday 8/9 9pm-11pm EDT/7pm-9pm PDT
+
+<h3>Discord</h3>
+We are offering a new social media connection this year with Discord. Connect with us for the week before and after go congress using text and voice chat. (Connect to Discord)[] through our provided link and chat with go players around the world.
+
+Note: This discord is a limited event offering and will be turned off after the go congress.
+
+<h3>Beginners Teaching Night</h3>
+**Official Beginners Teaching**
+If you are interested in learning how to play go, or if you have friends who are interested in learning to play, we will have a comprehensive beginners teaching session. New players are free to stay for as much or little time as they want, and to arrive any time during the Teaching session.
+
+*Time: Tuesday, 8/4 8pm-11pm EDT/5pm-8pm PDT
+
+**Drop-In Hours**
+We’re pleased to be able to offer drop-in teaching for beginners. We will have a teacher on hand to show the basics to new players.
+
+*Monday, 8/3 8pm-11pm EDT/5pm-8pm PDT
+*Wednesday, 8/5 8pm-11pm EDT/5pm-8pm PDT
+*Friday, 8/7 8pm-11pm EDT/5pm-8pm PDT
