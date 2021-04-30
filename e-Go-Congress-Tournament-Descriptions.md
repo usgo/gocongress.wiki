@@ -1,6 +1,6 @@
 This is to provide a markdown tournament description for adding to the gocongress.org site. These differ from in-person congress tournament descriptions.
 
-<h3>e-Go Open</h3
+<h1>e-Go Open</h1>
 
 
 Welcome to the e-Go Congress Online Open! This page contains all the information you need to participate. Please read this page carefully and reach out to the TD at [open@gocongress.org] with any questions.
@@ -51,12 +51,12 @@ Please note that OGS usernames will be used for pairing. Once pairs are posted, 
 Pairs and results will be linked on this page. Pairings will go up at least one hour before the start of each round, and standings will be posted as soon as all results are in.
 
 
-<h3>Blitz Tournament</h3>
+<h1>Blitz Tournament</h1>
 
-<h3>9x9 Tournament</h3>
+<h1>9x9 Tournament</h1>
 
 
-<h3>Double Digit Kyu Tournament</h3>
+<h1>Double Digit Kyu Tournament</h1>
 **(Result Submissions Form)[]**
 
 (Standings after Round 2)[]
@@ -98,11 +98,11 @@ File -> Set Preferences -> Check “Flashing” and Select “Beeping” or “1
 
 
 
-<h3>Relay Go Competition</h3>
+<h1>Relay Go Competition</h1>
 
-<h3>Bob High Memorial Song and Poetry Competition</h3>
+<h1>Bob High Memorial Song and Poetry Competition</h1>
 
-<H3>Hangouts</h3>
+<H1>Hangouts</h1>
 For those who miss the camaraderie of the US Go Congress, and for those who want to make some new go-playing friends, we are offering a chance to “hangout” on Zoom.
 
 Hangout Times
@@ -110,12 +110,12 @@ Hangout Times
 *Sunday 8/9 3pm-6pm EDT/12pm-3pm PDT
 *Sunday 8/9 9pm-11pm EDT/7pm-9pm PDT
 
-<h3>Discord</h3>
+<h1>Discord</h1>
 We are offering a new social media connection this year with Discord. Connect with us for the week before and after go congress using text and voice chat. (Connect to Discord)[] through our provided link and chat with go players around the world.
 
 Note: This discord is a limited event offering and will be turned off after the go congress.
 
-<h3>Beginners Teaching Night</h3>
+<h1>Beginners Teaching Night</h1>
 **Official Beginners Teaching**
 If you are interested in learning how to play go, or if you have friends who are interested in learning to play, we will have a comprehensive beginners teaching session. New players are free to stay for as much or little time as they want, and to arrive any time during the Teaching session.
 
