@@ -132,8 +132,73 @@ File -> Set Preferences -> Check “Flashing” and Select “Beeping” or “1
 
 
 <h1>Relay Go Competition</h1>
+**Relay Go** 
+Updates and Pairings To play in the tournament, make sure you have Zoom installed. We will send you a link to the tournament site after you join the Zoom meeting on Saturday (you received a link in your email). Make sure to join the meeting 10 minutes earlier (7:50pm EDT) to better prepare yourself for the tournament. We will close final check-ins on the tournament site at 8:10pm EDT sharp.
+
+Players should follow the (instructions with graphic walkthrough)[https://docs.google.com/spreadsheets/d/1udy922kv5UNiIGP5P5c365r05K4zSxpCtVSKCpZ3laE/edit#gid=1163915458] before the tournament. Due to uncertainties of an online tournament, we anticipate the final pairings to vary slightly.
+
+**Time and Date:** 8/8 at 8p EDT/5p PDT
+**Time Settings:** 80 minutes per team, absolute time
+**Platform:** The Relay Tournament will be hosted on OGS and Zoom.
+**Handicaps:** No handicaps as each team will be pre-assigned by rank
+**Rules:** AGA rules will be used. Komi for white is 7.5 points.
+**Prizes:** Appointed captains of each team will receive awards. Also two Most Valuable Players (MVP) of each winning team will receive awards
+
+**Description:** We will most likely run four games at once.
+Each game consists of two teams competing against each other in Rengo format (two players from team A vs. two players from team B).
+Each team has one coach and two people playing rengo at a time. The coach will be in the Zoom study room with all other players to strategize.
+More specific rules can be found within our (documentation)[https://docs.google.com/spreadsheets/d/1udy922kv5UNiIGP5P5c365r05K4zSxpCtVSKCpZ3laE/edit#gid=1474281742]
+
+**Coaches:**
+Eric Lui and Michael Chen for the top board
+Michael Fodera and Sichen Zhong for other boards
+
+**Tournament Directors**
+*TD: Audrey Wang
+*Asst. TDs: William Luff, Milan Mladenovic, Neill Ritter
+
+
+Note: This event will be live streamed and commented on by Myungwan Kim and Julie Burrall on Twitch
 
 <h1>Bob High Memorial Song and Poetry Competition</h1>
+**Contest Submission**
+*Entries can be submitted here.
+
+**Timeline**
+*Contest Opens: 12 pm EDT on Monday, July 20
+*Contest Closes: 11pm EDT on Monday, August 3
+*Voting on Finalists Opens: 12pm EDT on Thursday, August 6
+*Voting on Finalists Closes: 12pm EDT on Saturday, August 8
+
+**Rules of the Contest**
+**Subject matter:** Should relate to Go in some way.
+**Length:** each entry should fit on a single, double-spaced page. Use two columns if necessary. If two pages are used, it may be edited for publication.
+**There are two separate competitions:** Poetry and Song. There is a maximum of three entries per person total. For each written entry in either contest, a performance/reading of that entry may be uploaded as an audio/video attachment as well. The performance may be played for winners in the closing ceremony.
+*Entries may not be under consideration for publication elsewhere.
+*Your uploaded written entry file should make NO REFERENCE to the author. All entries will be judged anonymously and solely based on the written entry. If two judges know the author of a piece, it will be disqualified.
+*Entries remain the property of the author. However, the AGA is entitled to print the entry in the AGA Songbook, and the AGA E-Journal.
+*The contest is open to all current AGA members, and members of their immediate family. (Spouse, Children, grandchildren, parents, and grandparents.) The contest is also open to all participants in the e-Go Congress and their immediate family.
+*The judges will select the finalists. An online vote will determine the winners. Any performance attachment will not be viewed by the judges nor shown as part of the online vote.
+
+**Identification of Pieces**
+Because judges will view your piece as an anonymous entry, it is important that you do two things:
+1. DO NOT INCLUDE any identifying information in the
+*Title of your entry
+*Special information about your entry
+*File with your written entry
+2. DO INCLUDE the title of your entry on the file(s) that you upload. Use the same title on any performance file. This will be the only way that we can identify your written entry and, if needed, the performance file.
+**Judging of the Contest**
+*A panel of 3-5 judges will each read and rate all entries. The top scoring entries will become the finalists.
+*A small number of entries that become finalists will be publicized on the AGA’s Twitch channel. Online voters will choose the winners from among the finalists.
+Note: Youth (< 18) entries are encouraged and may be judged separately.
+
+**Awards and Prizes**
+*The number of prizes to be awarded in each category will be determined at the sole discretion of the judges.
+*Selected winning entries may be read and/or sung at the closing ceremony, and subsequently may be published in the AGA EJournal, and a future edition of the AGA songbook.
+*Note: There is a special prize for best first time submission.
+
+**Additional Information**
+Keep in mind that if you are writing a parody of a song or poem, the judges may or may not be familiar with that work. If there is any special information we should know about the origin of your piece, please include that information below. We need both the name and the author of the original and, if possible, also provide a recording of the original song or a text of the poem.
 
 <H1>Hangouts</h1>
 For those who miss the camaraderie of the US Go Congress, and for those who want to make some new go-playing friends, we are offering a chance to “hangout” on Zoom.
