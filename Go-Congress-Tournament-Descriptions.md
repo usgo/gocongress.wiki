@@ -1,10 +1,11 @@
+
 <h1>13x13 Tournament</h3>  
 **Location:**  
 **Director:** Jim Hlavka  
 **Eligibility:** Everyone  
 *Open Tournament  
   
-e-Go-Congress-Tournament-Descriptions  
+Played on a 13 x 13 Go board. Tournament scheduled for Sunday at 7:00 pm
 
 <h1>9x9 Tournament</h1> 
 **Location:**  
@@ -124,11 +125,11 @@ Round 1: Sunday at 9:00 am. Round 2: Sunday at 7:00 pm. Round 3: Monday at 9:00 
 
 This is the largest tournament in the US. Join up to 500 players and play one round a day in the US Open. Only at tyhe US Go Congress can you find so many players to play against. One game a day at 9am in the morning; Sunday, Monday, Tuesday, Thursday, Friday, and Saturday.
 
-<h1>Womens Tournament<h1>
-**Location:** Main Playing Room
-**Director:** Lisa Scott, Laura Sparks
-**Eligibility:** Women
-*Open Tournament
+<h1>Womens Tournament<h1>  
+**Location:** Main Playing Room  
+**Director:** Lisa Scott, Laura Sparks  
+**Eligibility:** Women  
+*Open Tournament  
 
 The 15th(2021) annual US Women’s Tournament is a four round handicap tournament which allows female go players to meet and play each other in a fun and competitive environment.
 
