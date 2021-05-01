@@ -1,16 +1,16 @@
-<h1>13x13 Tournament</h3>
-**Location:**
-**Director:** Jim Hlavka
-**Eligibility:** Everyone
-*Open Tournament
+<h1>13x13 Tournament</h3>  
+**Location:**  
+**Director:** Jim Hlavka  
+**Eligibility:** Everyone  
+*Open Tournament  
+  
+e-Go-Congress-Tournament-Descriptions  
 
-e-Go-Congress-Tournament-Descriptions
-
-<h1>9x9 Tournament</h1>
-**Location:**
-**Director:** Pete Schumer
-**Eligibility:** Everyone
-*Open Tournament
+<h1>9x9 Tournament</h1> 
+**Location:**  
+**Director:** Pete Schumer  
+**Eligibility:** Everyone  
+*Open Tournament  
 
 Kick off the USGC right with a 9 x 9 tournament, Saturday night at 9:00 pm, right after the Opening Ceremonies!
 
