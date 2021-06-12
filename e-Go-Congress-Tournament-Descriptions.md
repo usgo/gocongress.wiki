@@ -1,4 +1,4 @@
-This is to provide a markdown tournament description for adding to the gocongress.org site. These differ from in-person congress tournament descriptions. ** Test **
+This is to provide a markdown tournament description for adding to the gocongress.org site. These differ from in-person congress tournament descriptions.
 
 <h1>e-Go Open</h1>
 
