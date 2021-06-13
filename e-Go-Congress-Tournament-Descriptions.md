@@ -3,53 +3,52 @@ This is to provide a markdown tournament description for adding to the gocongres
 <h1>e-Go Open</h1>
 
 
-Welcome to the e-Go Congress Online Open! This page contains all the information you need to participate. Please read this page carefully and reach out to the TD at [open@gocongress.org] with any questions.
- 
-An (instructional video with a walkthrough)[https://www.youtube.com/watch?v=lFQzxZDxjWw&t] of how to find your pairs and create your game will help setup your games.
-(Round 1 Pairs)[] | (Round 1 Standings)[]
-(Round 2 Pairs)[] | (Round 2 Standings)[]
-(Round 3 Pairs)[] | (Round 3 Standings)[]
-(Round 4 Pairs)[] | (Round 4 Standings)[]
+**Welcome to the e-Go Congress Online Open!**  This page contains all the information you need to participate. Please read this page carefully and reach out to the TD at open@gocongress.org with any questions.  
+   
+An [instructional video with a walkthrough](https://www.youtube.com/watch?v=lFQzxZDxjWw&t) of how to find your pairs and create your game will help setup your games.  
+[Round 1 Pairs]() | [Round 1 Standings]()  
+[Round 2 Pairs]() | [Round 2 Standings]()  
+[Round 3 Pairs]() | [Round 3 Standings]()  
+[Round 4 Pairs]() | [Round 4 Standings]()  
+  
+Once your game is finished, you must fill out the [results submission form]().  
+***  
+###Online Open Player List###  
+  
+**Attention all players!** Please [check the player list]() to confirm that you are properly registered. The list is alphabetized by OGS username. Please note that the pairing software changes the capitalization of usernames.  
+  
+Please confirm that your OGS username is correct, that your rank is correct, and that your round participation is correct (noted in the “Participation” column as + for participating and - for skipping). Ignore the RT and MM columns.  This player list was created based on the check-in form. If you are not on this list but should be, it’s because we are missing either your check-in information or your OGS handle.  
+   
+Please contact the TD at open@gocongress.org with any corrections or additions as soon as possible.  
+   
+All games will be played on OGS. Please be sure to join the [AGA group on OGS](https://online-go.com/group/446) so that you are aware of important announcements.  
+   
+[Copy this screenshot screenshot](https://drive.google.com/file/d/1sbuW3u_8ze8OuJqI1GSdO9WOnIu9K-bb/view?usp=sharing) for how to properly format your game. **Please be sure to check the pairing sheet for your player color and handicap.**  
+  
+Once the first round starts, a link to the results submission form will also be available here.  
+   
+If you have any questions, please contact the Tournament Directors at open@gocongress.org  
+   
+**Time and Date**  
+* Round 1: Saturday, 7/17 at 4p EDT/1p PDT (note the different time)  
+* Round 2: Sunday, 7/18 at 1p EDT/10a PDT  
+* Round 3: Sunday, 7/18 at 7p EDT/4p PDT (note the different time)  
+* Round 4: Saturday, 7/24 at 1p EDT/10a PDT  
 
-Once your game is finished, you must fill out the (results submission form)[].  
-***
-<h3>Online Open Player List</h3>
-
-Attention all players! Please (check the player list)[] to confirm that you are properly registered. The list is alphabetized by OGS username. Please note that the pairing software changes the capitalization of usernames.
-
-Please confirm that your OGS username is correct, that your rank is correct, and that your round participation is correct (noted in the “Participation” column as + for participating and - for skipping). Ignore the RT and MM columns.
-This player list was created based on the check-in form. If you are not on this list but should be, it’s because we are missing either your check-in information or your OGS handle.
- 
-Please contact the TD at [open@gocongress.org] with any corrections or additions as soon as possible.
- 
-All games will be played on OGS. Please be sure to join the (AGA group on OGS)[https://online-go.com/group/446] so that you are aware of important announcements.
- 
-(Copy this screenshot screenshot)[https://drive.google.com/file/d/1sbuW3u_8ze8OuJqI1GSdO9WOnIu9K-bb/view?usp=sharing] for how to properly format your game. **Please be sure to check the pairing sheet for your player color and handicap.**
- 
-Once the first round starts, a link to the results submission form will also be available here.
- 
-If you have any questions, please contact the Tournament Directors at [open@gocongress.org]
- 
-**Time and Date**
-*Round 1: Saturday, 7/17 at 4p EDT/1p PDT (note the different time)
-*Round 2: Sunday, 7/18 at 1p EDT/10a PDT
-*Round 3: Sunday, 7/18 at 7p EDT/4p PDT (note the different time)
-*Round 4: Saturday, 7/24 at 1p EDT/10a PDT
-**Time Settings:** 1 hour main time, 5 periods of 30 seconds byo-yomi (for all players)
-**Platform:** The e-Go Congress Open will be hosted on OGS. For more information, check out the (OGS e-Go Congress handbook)[https://docs.google.com/document/d/e/2PACX-1vQdAqtIRFz_4fFBNZxNMNsx3y4Sg1YEVJ3Q5oWRyFmqNyG2dDtkFAXD4m5q64Q-YCSDTOILzSchMQ0e/pub?embedded=true].
-**Description:** e-Go Congress Open is a four-round, Swiss-McMahon style tournament. It is the main tournament of the e-Go Congress.
-**Byes:** If you have to skip a round, you must request a “bye” from the TD before 8:00 p EDT the night before that round. You can email the TD at [open@gocongress.org]. If a bye is not requested ahead of time and you miss a round, you will automatically forfeit the game.
-**Handicaps:** Games will be even in most sections, with a compensation to white (komi) of 7.5 points. In handicap games, komi for white is 0.5 points. In the lower kyu sections the TD will assign handicaps based on rank -2. (Example: a 7k and a 5k will play even, but a 5k will give a 9k a two stone handicap.)
-Any handicap games will be noted on the pairing sheet. Only play at a handicap if the pairing sheet includes handicap information for your match.
-**Rules:** AGA rules will be used. Komi for white is 7.5 points.
-**Prizes:** Top players in each section will receive awards. Award sections will be divided based on the number of participants at each entering rank.
-No-Show Opponents Players have 20 minutes to show up for their game after the start of the round. If they do not show up in 20 minutes, they will receive a bye-loss.
-**Tournament Directors:** Dan Ritter, Milan Mladenovic, Cat Mai
-
-Please note that OGS usernames will be used for pairing. Once pairs are posted, players will be required to find their opponent on OGS and coordinate with them to create a game using the correct tournament settings.
-
-Pairs and results will be linked on this page. Pairings will go up at least one hour before the start of each round, and standings will be posted as soon as all results are in.
-
+**Time Settings:** 1 hour main time, 5 periods of 30 seconds byo-yomi (for all players)  
+**Platform:** The e-Go Congress Open will be hosted on OGS. For more information, check out the [OGS e-Go Congress handbook](https://docs.google.com/document/d/e/2PACX-1vQdAqtIRFz_4fFBNZxNMNsx3y4Sg1YEVJ3Q5oWRyFmqNyG2dDtkFAXD4m5q64Q-YCSDTOILzSchMQ0e/pub?embedded=true).  
+**Description:** e-Go Congress Open is a four-round, Swiss-McMahon style tournament. It is the main tournament of the e-Go Congress.  
+**Byes:** If you have to skip a round, you must request a “bye” from the TD before 8:00 p EDT the night before that round. You can email the TD at open@gocongress.org. If a bye is not requested ahead of time and you miss a round, you will automatically forfeit the game.  
+**Handicaps:** Games will be even in most sections, with a compensation to white (komi) of 7.5 points. In handicap games, komi for white is 0.5 points. In the lower kyu sections the TD will assign handicaps based on rank -2. (Example: a 7k and a 5k will play even, but a 5k will give a 9k a two stone handicap.)  
+Any handicap games will be noted on the pairing sheet. Only play at a handicap if the pairing sheet includes handicap information for your match.  
+**Rules:** AGA rules will be used. Komi for white is 7.5 points.  
+**Prizes:** Top players in each section will receive awards. Award sections will be divided based on the number of participants at each entering rank.  
+No-Show Opponents Players have 20 minutes to show up for their game after the start of the round. If they do not show up in 20 minutes, they will receive a bye-loss.  
+**Tournament Directors:** Dan Ritter, Neil Ritter, Milan Mladenovic  
+  
+Please note that OGS usernames will be used for pairing. Once pairs are posted, players will be required to find their opponent on OGS and coordinate with them to create a game using the correct tournament settings.  
+  
+Pairs and results will be linked on this page. Pairings will go up at least one hour before the start of each round, and standings will be posted as soon as all results are in.  
 
 <h1>Blitz Tournament</h1>
 [Tutorial Video](https://youtu.be/Df_xW2gM4mQ)  
@@ -69,62 +68,42 @@ Day 4: Friday, 8/7 at 1p EDT/10a PDT
 **Prizes:** The winners of each group will be announced daily. At the end of the four days, we will declare anyone that wins every single game to be an honorary AI. Top players in each section will receive awards. Award sections will be divided based on the number of participants at each entering rank.  
 
 <h1>9x9 Tournament</h1>
-**Time and Date**
-* **Preliminaries:** Saturday, 8/1 at 8p EDT/5p PDT
-* **Finals:** Table winners will have playoffs throughout the week.
-**Time Settings**
-*6 person tables: 12 minutes per person, sudden death
-**Pairings**
-*Follow the instructions listed on the (pairings spreadsheet)[]
+**Time and Date**  
 
-**Platform:** The 9x9 tournament will be hosted on OGS. For more information, check out the (OGS e-Go Congress handbook)[https://docs.google.com/document/d/e/2PACX-1vQdAqtIRFz_4fFBNZxNMNsx3y4Sg1YEVJ3Q5oWRyFmqNyG2dDtkFAXD4m5q64Q-YCSDTOILzSchMQ0e/pub?embedded=true].
-**Description:** 9x9 games played in six-person round-robin tables (five rounds).
-**Results:** One player from each table will be declared the “Table Winner.” Table winners will meet in a playoff to determine Division winners. There will be three divisions: Dan, Single-digit kyu, and Double-digit kyu.
-**Rules:** AGA rules will be used. Komi is variable depending on rank difference. No handicap stones will be used.
-**Prizes:** The winners and two runner-ups of each division will receive an award after the finals are completed.
-**Tournament Directors:** Eric Wainwright, Emil Meng, Ke Lu, Solomon Smilack
+**Preliminaries:**  
+* Saturday, 8/1 at 8p EDT/5p PDT   
+**Finals:**  
+Table winners will have playoffs throughout the week.  
+**Time Settings:**   
+6 person tables: 12 minutes per person, sudden death  
+**Pairings**  
+Follow the instructions listed on the [pairings spreadsheet]() 
+
+**Platform:** The 9x9 tournament will be hosted on OGS. For more information, check out the [OGS e-Go Congress handbook](https://docs.google.com/document/d/e/2PACX-1vQdAqtIRFz_4fFBNZxNMNsx3y4Sg1YEVJ3Q5oWRyFmqNyG2dDtkFAXD4m5q64Q-YCSDTOILzSchMQ0e/pub?embedded=true).  
+**Description:** 9x9 games played in six-person round-robin tables (five rounds).  
+**Results:** One player from each table will be declared the “Table Winner.” Table winners will meet in a playoff to determine Division winners. There will be three divisions: Dan, Single-digit kyu, and Double-digit kyu.  
+**Rules:** AGA rules will be used. Komi is variable depending on rank difference. No handicap stones will be used.  
+**Prizes:** The winners and two runner-ups of each division will receive an award after the finals are completed. 
 
 <h1>Double Digit Kyu Tournament</h1>
-**(Result Submissions Form)[]**
+[Result Submissions Form will be posted here]()  
+[Standings after Round 2 will be posted here]()
 
-(Standings after Round 2)[]
+[Player List will be posted here]() || [Pairings will be posted here]()
 
-Wednesday July 20, **Round 3**: (Player List)[] || (Pairings)[]
+**Time and Date**  
+* Round 1: Monday, 7/19 at 8p EDT/5p PDT  
+* Round 2: Monday, 7/19 at 9:30p EDT/6:30p PDT  
+* Round 3: Tuesday, 7/20 at 9p EDT/6p PDT (notice time change)  
+* Round 4: Wednesday, 7/21 at 9p EDT/6p PDT
 
-**Time and Date**
-*Round 1: Tuesday, 8/4 at 8p EDT/5p PDT
-*Round 2: Tuesday, 8/4 at 9:30p EDT/6:30p PDT
-*Round 3: Wednesday, 8/5 at 8p EDT/5p PDT
-*Round 4: Wednesday, 8/5 at 9:30p EDT/6:30p PDT
+**Time Settings:** 30 minutes main time with 3 periods of 30 second byo-yomi.
 
-Time Settings 30 minutes main time with 3 periods of 30 second byo-yomi.
+**Platform:** The Double-Digit Kyu Tournament will be hosted on KGS. The KGS Terms of Service and Privacy Policy are available here: http://gokgs.com/tos.jsp. If you don’t have a KGS account, [sign up](http://gokgs.com/register/index.html) on their website.
 
-**Platform:** The Double-Digit Kyu Tournament will be hosted on KGS. The KGS Terms of Service and Privacy Policy are available here: http://gokgs.com/tos.jsp. If you don’t have a KGS account, (sign up)[ttp://gokgs.com/register/index.html] on their website.
+**Description:** Two rounds will be played on each day of the DDK Tournament. The first round will begin promptly at 8:00 p.m. EDT/ 5:00 p.m. PDT. You need to be signed in to KGS and in the AGA Tournament Room at least 30 minutes before the start so that you can find your pairing. Game challenges need to be posted and ready to start on time.
 
-**Description:** Two rounds will be played on each day of the DDK Tournament.  The first round will begin promptly at 8:00 p.m. EDT/ 5:00 p.m. PDT. You need to be signed in to KGS and in the AGA Tournament Room at least 30 minutes before the start so that you can find your pairing. Game challenges need to be posted and ready to start on time.
-
-You need to install freeware Client and SGF Editor CGoban first: (KGS)[http://www.gokgs.com/] is not available for iPad. If you don’t have a KGS account, (sign up)[http://gokgs.com/register/index.html] on their website.
-Please don’t use “the Shin KGS Web Interface” or “the GoUniverse Chrome Extension”.
-**Pairings:** A link to the pairings spreadsheet will be posted in the AGA Tournament Room before 6 pm EDT. Pairings will be posted for the first game on Tuesday and the first game on Wednesday. The player taking Black should create the game.
-
-**How to start a new game**
-
-How to enter “AGA Tournaments” room KGS->Rooms->Room List->Tournaments->AGA Tournaments
-Click “Custom Game” button at top right corner. In the pop-up window, put ID of your opponent in title. In the drop-up menu, choose “Free” game.
-**Rules:** AGA rules In even games, komi for White is 7.5 points.
-Time System is “Byo-Yomi” 30 minutes main time plus three periods of 30 seconds byo-yomi
-File -> Set Preferences -> Check “Flashing” and Select “Beeping” or “10s Countdown”.
-**Byes:** If you have to skip a round, you must request a “bye” from the TD before 8 pm EDT the night before that round. You can email the TD at [ddk@gocongress.org]. If a bye is not requested ahead of time and you miss a round, you will automatically forfeit the game.
-
-**Handicaps:** Games will be handicapped based on rank. The TD will make every effort to minimize the number of handicap games each player has, but some players may have more handicap games than others. In even games, compensation to white (komi) of 7.5 points. In handicap games, komi for white is 0.5 points.
-
-**Rules:** AGA rules will be used. Komi for white is 7.5 points.
-
-**Forfeits and Escapers:** A game will be forfeit if a player is more than 15 min late. A game will be declared over if one player “escapes” the game for 15 minutes without letting a TD or opponent know what happened. If someone “escapes” repeatedly, the TDs may at their discretion remove the player from the tournament.
-
-**Results:** The winner of the game should report the result. There is a link to the Results Form in the lower panel. You should fill in your email so that we can send to a confirmation. Please send the results promptly so that new pairings can be created for the next round. Look for the Final Standings and Prizes link on Thursday, August 6.
-
-
+You need to install freeware Client and SGF Editor CGoban first: [KGS](http://www.gokgs.com/) is not available for iPad. If you don’t have a KGS account, [sign up](http://gokgs.com/register/index.html) on their website. Please don’t use “the Shin KGS Web Interface” or “the GoUniverse Chrome Extension”. Pairings: A link to the pairings spreadsheet will be posted in the AGA Tournament Room before 6 pm EDT. Pairings will be posted for the first game on Tuesday and the first game on Wednesday. The player taking Black should create the game.
 
 <h1>Relay Go Competition</h1>
 **Relay Go** 
