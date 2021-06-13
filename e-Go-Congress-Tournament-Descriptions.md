@@ -105,6 +105,31 @@ Follow the instructions listed on the [pairings spreadsheet]()
 
 You need to install freeware Client and SGF Editor CGoban first: [KGS](http://www.gokgs.com/) is not available for iPad. If you don’t have a KGS account, [sign up](http://gokgs.com/register/index.html) on their website. Please don’t use “the Shin KGS Web Interface” or “the GoUniverse Chrome Extension”. Pairings: A link to the pairings spreadsheet will be posted in the AGA Tournament Room before 6 pm EDT. Pairings will be posted for the first game on Tuesday and the first game on Wednesday. The player taking Black should create the game.
 
+<h1>Pair Go</h1>
+**Time and Date:**  
+Round 1: Thursday, August 6 at 8p EDT/5p PDT  
+Round 2: Thursday, August 6 at 9:30p EDT/6:30p PDT  
+  
+**Platform:** The Pair Go Tournament will be hosted on Pandanet. **You must have the newest version of Pandanet(GoPanda2)**.  
+The Pandanet (IGS) Terms of Service and Privacy Policy are available [on their site](https://pandanet-igs.com/communities/pandanet/411).  
+If you don’t have a Pandanet account, [sign up on their site](https://pandanet-igs.com/igs_users/register).  
+**Game Setup:** The settings for this tournament should already be pre-set. Make sure Black player 1 and white player 1 are female.  
+**Time Settings:** 20 minutes and 2 stones per 60 seconds.  
+**Description:** This is a team tournament with teams made up of two people, usually one male and one female player. The players may not consult with each other during the game.  
+**Brackets:**  
+Teams will be put in brackets based on combined rank which will be calculated by the Tournament Director.  
+The four teams in the same bracket will be seeded according to their respective combined ranks.  
+In the first round, the No. 1 seed will play the No. 2 seed, while the No. 3 seeds will play the No. 4 seed.  
+In the second round, the winners will play and the losers will play.  
+  
+**Game Results:** After the game, the winning team marks itself in the Official Bracket.  
+**Rule Set:** Japanese rules
+
+<h1>Pandanet AGA City League Finals</h1>
+The Pandanet-AGA City League has been run for the last nine years with players from all over the US and Canada. They have formed teams around cities and played on Pandanet to see who is the strongest city. This tournament has players from 4p to 13k within the three leagues. This year’s finalists will be decided at the last round in May. Full tournament information, players, and game records can be found on the [Pandanet City League website] (http://pandanet-igs.com/communities/agacityleague.html).
+
+The finals will be played on Pandanet on Friday July 23rd. The final round will be reviewed live on Twitch.
+
 <h1>Relay Go Competition</h1>
 **Relay Go** 
 Updates and Pairings To play in the tournament, make sure you have Zoom installed. We will send you a link to the tournament site after you join the Zoom meeting on Saturday (you received a link in your email). Make sure to join the meeting 10 minutes earlier (7:50pm EDT) to better prepare yourself for the tournament. We will close final check-ins on the tournament site at 8:10pm EDT sharp.
